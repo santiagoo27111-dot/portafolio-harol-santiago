@@ -1,0 +1,16 @@
+Créditos visuales
+
+Portada, fotografía de fondo: Markus Spiske, Pexels
+https://www.pexels.com/it-it/foto/tecnologia-sfocatura-computer-display-4383298/
+
+Experiencia, imagen ilustrativa de electrónica: Chengxin Zhao, Pexels
+https://www.pexels.com/photo/close-up-of-a-person-connecting-electronic-components-15470540/
+
+Experiencia, imagen ilustrativa de logística: Tiger Lily, Pexels
+https://www.pexels.com/photo/shelves-on-a-warehouse-4483608/
+
+Iconos: Bootstrap Icons, licencia MIT
+https://icons.getbootstrap.com/
+
+Tipografías: Inter y Space Grotesk, SIL Open Font License.
+Los textos de las licencias se encuentran en assets/.

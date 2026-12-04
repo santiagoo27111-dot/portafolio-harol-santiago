@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f9f8f4">
+  <meta name="description" content="Portafolio de Harol Santiago Mengua Sánchez, estudiante de Análisis y Desarrollo de Software en el SENA. Conoce su formación, habilidades y experiencia.">
+  <title>Harol Santiago Mengua Sánchez | Portafolio</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="tema.js"></script>
+  <script src="interacciones.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#inicio" aria-label="Harol Santiago, inicio">
+        <span class="brand-icon" aria-hidden="true">H<span>.</span></span>
+        <span>harol<span class="wordmark-period">.</span></span>
+      </a>
+      <nav id="navegacion" class="site-nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacion">Formación</a>
+        <a href="#experiencia">Experiencia</a>
+      </nav>
+      <div class="header-controls">
+        <button class="icon-button theme-toggle" type="button" aria-label="Tema oscuro" aria-pressed="false" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion" hidden>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+    <section class="container hero" aria-labelledby="nombre">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">Desarrollo de software</p>
+        <h1 id="nombre"><span>Harol Santiago</span> <span class="accent">Mengua Sánchez</span></h1>
+        <p class="hero-intro">Estudio Análisis y Desarrollo de Software en el SENA. Me interesa construir aplicaciones web y aplicar lo que aprendo a problemas reales.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#habilidades">Explorar habilidades</a>
+          <a class="button button-outline" href="#formacion">Mi trayectoria</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="editor-stage">
+          <span class="editor-orbit" aria-hidden="true"></span>
+          <div class="code-editor">
+            <div class="editor-toolbar">
+              <span class="editor-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>Ejemplos de desarrollo web</span>
+              <span class="bi bi-code-slash" aria-hidden="true"></span>
+            </div>
+            <div class="editor-tabs" role="tablist" aria-label="Lenguajes de ejemplo" hidden>
+              <button id="tab-html" type="button" role="tab" aria-selected="false" aria-controls="ejemplo-html" tabindex="-1"><span class="file-type type-html" aria-hidden="true">&lt;&gt;</span> HTML</button>
+              <button id="tab-css" type="button" role="tab" aria-selected="false" aria-controls="ejemplo-css" tabindex="-1"><span class="file-type type-css" aria-hidden="true">#</span> CSS</button>
+              <button id="tab-js" type="button" role="tab" aria-selected="true" aria-controls="ejemplo-js"><span class="file-type type-js" aria-hidden="true">JS</span> JavaScript</button>
+            </div>
+            <div class="editor-code" id="ejemplo-html" role="tabpanel" aria-labelledby="tab-html" tabindex="0" hidden>
+              <ol aria-label="Ejemplo de HTML">
+                <li><code><span class="syntax-keyword">&lt;article</span> <span class="syntax-name">class</span>=<span class="syntax-string">"perfil"</span><span class="syntax-keyword">&gt;</span></code></li>
+                <li><code>  <span class="syntax-keyword">&lt;h2&gt;</span>Harol Santiago<span class="syntax-keyword">&lt;/h2&gt;</span></code></li>
+                <li><code>  <span class="syntax-keyword">&lt;p&gt;</span>Estudiante de software<span class="syntax-keyword">&lt;/p&gt;</span></code></li>
+                <li><code>  <span class="syntax-keyword">&lt;a</span> <span class="syntax-name">href</span>=<span class="syntax-string">"#habilidades"</span><span class="syntax-keyword">&gt;</span></code></li>
+                <li><code>    Explorar habilidades</code></li>
+                <li><code>  <span class="syntax-keyword">&lt;/a&gt;</span></code></li>
+                <li><code><span class="syntax-keyword">&lt;/article&gt;</span></code></li>
+              </ol>
+            </div>
+            <div class="editor-code" id="ejemplo-css" role="tabpanel" aria-labelledby="tab-css" tabindex="0" hidden>
+              <ol aria-label="Ejemplo de CSS">
+                <li><code><span class="syntax-comment">/* Estilos para la tarjeta */</span></code></li>
+                <li><code><span class="syntax-keyword">.perfil</span> {</code></li>
+                <li><code>  <span class="syntax-name">display</span>: <span class="syntax-string">grid</span>;</code></li>
+                <li><code>  <span class="syntax-name">gap</span>: <span class="syntax-value">1rem</span>;</code></li>
+                <li><code>  <span class="syntax-name">padding</span>: <span class="syntax-value">1.5rem</span>;</code></li>
+                <li><code>  <span class="syntax-name">border-radius</span>: <span class="syntax-value">1rem</span>;</code></li>
+                <li><code>}</code></li>
+              </ol>
+            </div>
+            <div class="editor-code" id="ejemplo-js" role="tabpanel" aria-labelledby="tab-js" tabindex="0">
+              <ol aria-label="Ejemplo de JavaScript">
+                <li><code><span class="syntax-comment">// Mi perfil en JavaScript</span></code></li>
+                <li><code><span class="syntax-keyword">const</span> <span class="syntax-name">perfil</span> = {</code></li>
+                <li><code>  nombre: <span class="syntax-string">"Harol Santiago"</span>,</code></li>
+                <li><code>  formacion: <span class="syntax-string">"ADSO · SENA"</span>,</code></li>
+                <li><code>  enfoque: <span class="syntax-string">"Desarrollo web"</span>,</code></li>
+                <li><code>  ciudad: <span class="syntax-string">"Bogotá, Colombia"</span></code></li>
+                <li><code>};</code></li>
+              </ol>
+            </div>
+            <div class="editor-status"><span class="bi bi-terminal" aria-hidden="true"></span><span id="editor-label">perfil.js</span></div>
+          </div>
+          <span class="editor-float bi bi-braces" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <dl class="container quick-facts" aria-label="Datos de mi perfil">
+      <div class="quick-fact">
+        <dt><span class="bi bi-mortarboard" aria-hidden="true"></span>Formación actual</dt>
+        <dd>Tecnólogo ADSO <span class="fact-dot">·</span> SENA</dd>
+      </div>
+      <div class="quick-fact">
+        <dt><span class="bi bi-code-slash" aria-hidden="true"></span>Enfoque</dt>
+        <dd>Desarrollo web</dd>
+      </div>
+      <div class="quick-fact">
+        <dt><span class="bi bi-globe2" aria-hidden="true"></span>Idiomas</dt>
+        <dd>Español <span class="fact-dot">·</span> Inglés B1</dd>
+      </div>
+    </dl>
+
+    <section class="container section about" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <div>
+        <p class="eyebrow">Sobre mí</p>
+        <h2 id="titulo-sobre-mi">Me gusta entender cómo funcionan las cosas<span class="accent">.</span></h2>
+        <dl class="personal-facts">
+          <div><dt>Ubicación</dt><dd>Bogotá D.C., Colombia</dd></div>
+          <div><dt>Nacimiento</dt><dd><time id="fecha-nacimiento" datetime="2008-11-27">27 de noviembre de 2008</time> <span id="edad" class="age"></span></dd></div>
+        </dl>
+      </div>
+      <div class="about-copy">
+        <p>Soy bachiller académico y técnico en Sistemas del Colegio Nueva Roma. Vivo en Bogotá D.C. y actualmente curso el Tecnólogo en Análisis y Desarrollo de Software del Servicio Nacional de Aprendizaje (SENA).</p>
+        <p>Aprendo por mi cuenta y me interesa comprender a fondo las tecnologías con las que trabajo. Me considero responsable, disciplinado y perseverante. Al enfrentar un problema, suelo analizarlo, dividirlo en partes y buscar formas de aplicar lo que sé.</p>
+        <ul class="qualities" aria-label="Fortalezas personales">
+          <li>Pensamiento lógico</li><li>Iniciativa</li><li>Adaptabilidad</li><li>Aprendizaje autónomo</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section skills-band" id="habilidades" aria-labelledby="titulo-habilidades">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Habilidades</p>
+            <h2 id="titulo-habilidades">Mi caja de herramientas<span class="accent">.</span></h2>
+          </div>
+          <p>Conocimientos que aplico y sigo fortaleciendo durante mi formación.</p>
+        </div>
+        <div class="skill-filters" aria-label="Filtrar habilidades" role="group" hidden>
+          <button class="filter" type="button" data-filter="todo" aria-pressed="true">Todas</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Desarrollo web</button>
+          <button class="filter" type="button" data-filter="ingenieria" aria-pressed="false">Ingeniería de software</button>
+          <button class="filter" type="button" data-filter="soporte" aria-pressed="false">Herramientas y soporte</button>
+        </div>
+        <p class="sr-only" id="estado-habilidades" aria-live="polite"></p>
+        <div class="skill-grid" id="lista-habilidades">
+          <article class="skill-card" data-category="web">
+            <span class="skill-icon bi bi-window" aria-hidden="true"></span>
+            <h3>Frontend</h3>
+            <p>Interfaces web y componentes interactivos.</p>
+            <ul class="tags" aria-label="Tecnologías de frontend"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li></ul>
+          </article>
+          <article class="skill-card" data-category="web">
+            <span class="skill-icon bi bi-hdd-network" aria-hidden="true"></span>
+            <h3>Backend</h3>
+            <p>Lógica de servidor y comunicación entre aplicaciones.</p>
+            <ul class="tags" aria-label="Tecnologías de backend"><li>Node.js</li><li>Express</li><li>APIs REST</li></ul>
+          </article>
+          <article class="skill-card" data-category="web ingenieria">
+            <span class="skill-icon bi bi-database" aria-hidden="true"></span>
+            <h3>Bases de datos</h3>
+            <p>Diseño, modelado y consulta de datos relacionales.</p>
+            <ul class="tags" aria-label="Tecnologías y conocimientos de bases de datos"><li>SQL</li><li>PostgreSQL</li><li>Modelado de datos</li></ul>
+          </article>
+          <article class="skill-card" data-category="ingenieria">
+            <span class="skill-icon bi bi-diagram-3" aria-hidden="true"></span>
+            <h3>Ingeniería de software</h3>
+            <p>Análisis y diseño de soluciones, con atención a la calidad y la seguridad.</p>
+            <ul class="tags" aria-label="Conocimientos de ingeniería de software"><li>Requerimientos</li><li>Arquitectura</li><li>Pruebas</li><li>Seguridad web</li><li>Documentación técnica</li></ul>
+          </article>
+          <article class="skill-card" data-category="soporte">
+            <span class="skill-icon bi bi-tools" aria-hidden="true"></span>
+            <h3>Herramientas y soporte</h3>
+            <p>Control de versiones, ofimática y soporte de equipos informáticos.</p>
+            <ul class="tags" aria-label="Herramientas y soporte técnico"><li>Git</li><li>GitHub</li><li>Ofimática</li><li>Mantenimiento</li></ul>
+          </article>
+          <article class="skill-card" data-category="soporte">
+            <span class="skill-icon bi bi-cpu" aria-hidden="true"></span>
+            <h3>Inteligencia artificial</h3>
+            <p>Formación complementaria e interés por aplicar la IA al desarrollo tecnológico.</p>
+            <ul class="tags" aria-label="Conocimientos de inteligencia artificial"><li>IA aplicada</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section education" id="formacion" aria-labelledby="titulo-formacion">
+      <div>
+        <p class="eyebrow">Formación</p>
+        <h2 id="titulo-formacion">Mi recorrido académico<span class="accent">.</span></h2>
+      </div>
+      <ol class="education-list">
+        <li>
+          <div class="education-marker current" aria-hidden="true"></div>
+          <div><span class="education-label">En curso</span><h3>Tecnólogo en Análisis y Desarrollo de Software</h3><p>Servicio Nacional de Aprendizaje (SENA)</p></div>
+        </li>
+        <li>
+          <div class="education-marker" aria-hidden="true"></div>
+          <div><h3>Bachiller académico y técnico en Sistemas</h3><p>Colegio Nueva Roma</p></div>
+        </li>
+        <li>
+          <div class="education-marker" aria-hidden="true"></div>
+          <div><h3>Matemáticas, lógica y geometría</h3><p>Seis meses de estudios en la Universidad Sergio Arboleda.</p></div>
+        </li>
+        <li>
+          <div class="education-marker" aria-hidden="true"></div>
+          <div><h3>Inteligencia artificial</h3><p>Formación complementaria en IA.</p></div>
+        </li>
+        <li>
+          <div class="education-marker" aria-hidden="true"></div>
+          <div><h3>Inglés intermedio</h3><p>Estudios de inglés, nivel B1.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section experience-band" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="container">
+        <p class="eyebrow">Experiencia</p>
+        <h2 id="titulo-experiencia">Lo que he puesto en práctica<span class="accent">.</span></h2>
+        <div class="experience-grid">
+          <article class="experience-card experience-academic">
+            <figure class="experience-image">
+              <img src="assets/electronica.webp" width="1000" height="530" alt="Manos conectando cables a una placa de prototipos." loading="lazy">
+              <figcaption>Imagen ilustrativa</figcaption>
+            </figure>
+            <div class="experience-body">
+              <span class="experience-label"><span class="bi bi-cpu" aria-hidden="true"></span> Proyectos académicos</span>
+              <h3>Software y hardware</h3>
+              <p>He participado en proyectos que integran programación y componentes físicos para resolver problemas.</p>
+              <details>
+                <summary>Qué fortalecí <span class="disclosure-icon" aria-hidden="true"></span></summary>
+                <p>Investigación, planificación, innovación y resolución de problemas al trabajar con software y hardware en un mismo proyecto.</p>
+              </details>
+            </div>
+          </article>
+          <article class="experience-card experience-work">
+            <figure class="experience-image">
+              <img src="assets/logistica.webp" width="1000" height="530" alt="Pasillo de un almacén con estantes y cajas." loading="lazy">
+              <figcaption>Imagen ilustrativa</figcaption>
+            </figure>
+            <div class="experience-body">
+              <span class="experience-label"><span class="bi bi-box-seam" aria-hidden="true"></span> Experiencia laboral informal</span>
+              <h3>Ventas y logística</h3>
+              <p>He trabajado en ventas, logística y almacenamiento.</p>
+              <details>
+                <summary>Qué fortalecí <span class="disclosure-icon" aria-hidden="true"></span></summary>
+                <p>Comunicación, organización, relaciones interpersonales y trabajo en equipo en entornos con tareas y prioridades distintas.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container goals-wrap" aria-labelledby="titulo-objetivos">
+      <div class="goals">
+        <div class="goals-copy">
+          <p class="eyebrow">Objetivos profesionales</p>
+          <h2 id="titulo-objetivos">Lo que quiero construir.</h2>
+          <p>Busco adquirir experiencia profesional en tecnología y quiero formarme como desarrollador integral. Mi objetivo es diseñar, desarrollar e implementar soluciones útiles, eficientes, seguras y escalables, y seguir aprendiendo con cada proyecto.</p>
+        </div>
+        <div class="goals-mark" aria-hidden="true">{ }</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <p><strong>Harol Santiago Mengua Sánchez</strong><span>Bogotá D.C., Colombia</span></p>
+    <div class="footer-links">
+      <a href="creditos.txt">Créditos de imágenes</a>
+      <a href="#inicio">Volver al inicio</a>
+    </div>
+  </footer>
+</body>
+</html>
